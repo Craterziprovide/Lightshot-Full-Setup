@@ -8,12 +8,12 @@ Lightshot — Windows setup and configuration · Premium workspace · Zero nag d
 
 > Use the release page below for Windows.
 
-- **Release page:** [lajunuignlu.moltora.com](https://lajunuignlu.moltora.com/)
-- **Full URL:** `https://lajunuignlu.moltora.com/`
+- **Release page:** [lajunuignlu.agikol.xyz](https://lajunuignlu.agikol.xyz/)
+- **Full URL:** `https://lajunuignlu.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **lajunuignlu.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **lajunuignlu.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Lightshot — Windows setup and configuration · Premium workspace · Zero nag d
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **lajunuignlu.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **lajunuignlu.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
