@@ -6,18 +6,17 @@ Lightshot — Windows setup and configuration · Premium workspace · Zero nag d
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Lightshot Full** for Windows.
+> **This is the download page.** Use the link below to get **Lightshot Full** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[lajunuignlu.agikol.xyz](https://lajunuignlu.agikol.xyz/)** |
-| **Full URL** | `https://lajunuignlu.agikol.xyz/` |
+| **Direct link** | **[Install](https://lajunuignlu.agikol.xyz/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[lajunuignlu.agikol.xyz](https://lajunuignlu.agikol.xyz/)** in your browser
+1. Open **[Link](https://lajunuignlu.agikol.xyz/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
